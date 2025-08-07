@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn the basics of HTML5, accessibility, and SEO through a sample semantic web page.">
+    <meta name="keywords" content="HTML5, Accessibility, SEO, Semantic HTML, Web Development">
+    <meta name="author" content="plp">
+
+    <title>HTML5 Accessibility & SEO Basics</title>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to Accessible Web Design</h1>
+        <p>Learn how to build websites that are inclusive and discoverable.</p>
+    </header>
+
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#tips">Accessibility Tips</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <article id="about">
+            <h2>About This Page</h2>
+            <p>This sample HTML5 page demonstrates how to structure content using semantic elements. It's built with accessibility and SEO in mind, ensuring both users and search engines can navigate and understand the content effectively.</p>
+        </article>
+
+        <section id="tips" aria-labelledby="accessibility-tips">
+            <h2 id="accessibility-tips">Accessibility Tips</h2>
+            <ul>
+                <li>Use semantic HTML5 elements to define structure.</li>
+                <li>Include <code>alt</code> text for images.</li>
+                <li>Label navigation and sections for screen readers using <code>aria-label</code>.</li>
+                <li>Ensure heading tags follow a logical order (e.g., H1 → H2 → H3).</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>If you have any questions or feedback, please <a href="mailto:you@example.com">email us</a>.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; plp web devel.</p>
+    </footer>
+
+</body>
+</html>
